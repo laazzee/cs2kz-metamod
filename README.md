@@ -9,29 +9,29 @@ Automated translation linter reports for cs2kz-metamod.
 | **Linter Errors** | 0 |
 | **Linter Warnings** | 0 |
 | **Total Languages** | 15 |
-| **Total Phrases** | 1137 |
-| **Phrases Missing Translations** | 1137 |
-| **Total Missing Entries** | 8071 |
+| **Total Phrases** | 1276 |
+| **Phrases Missing Translations** | 1058 |
+| **Total Missing Entries** | 8350 |
 | **Menu Files** | 11 |
 
 ## Language Coverage (Phrases)
 
 ```
-  chi (schinese)       [█████████████████░░░]  89.2% (1014/1137)
-  de (german)          [█████████░░░░░░░░░░░]  45.8% (521/1137)
-  en (english)         [████████████████████] 100.0% (1137/1137)
-  es (spanish)         [████████░░░░░░░░░░░░]  42.7% (485/1137)
-  fi (finnish)         [████░░░░░░░░░░░░░░░░]  20.7% (235/1137)
-  it (italian)         [███░░░░░░░░░░░░░░░░░]  20.0% (227/1137)
-  ko (koreana)         [███████████░░░░░░░░░]  57.6% (655/1137)
-  lv (latvian)         [█████░░░░░░░░░░░░░░░]  28.9% (329/1137)
-  nl (dutch)           [░░░░░░░░░░░░░░░░░░░░]   0.4% (5/1137)
-  pl (polish)          [█████████░░░░░░░░░░░]  46.0% (523/1137)
-  ru (russian)         [█████████████████░░░]  87.7% (997/1137)
-  sv (swedish)         [██████░░░░░░░░░░░░░░]  34.6% (393/1137)
-  tr (turkish)         [████░░░░░░░░░░░░░░░░]  23.2% (264/1137)
-  ua (ukrainian)       [███████████████████░]  99.3% (1129/1137)
-  zho (tchinese)       [██████████████████░░]  94.1% (1070/1137)
+  chi (schinese)       [███████████████████░]  99.5% (1269/1276)
+  de (german)          [████████░░░░░░░░░░░░]  40.8% (521/1276)
+  en (english)         [████████████████████] 100.0% (1276/1276)
+  es (spanish)         [███████░░░░░░░░░░░░░]  38.0% (485/1276)
+  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.4% (235/1276)
+  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.8% (227/1276)
+  ko (koreana)         [██████████░░░░░░░░░░]  51.3% (655/1276)
+  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.8% (329/1276)
+  nl (dutch)           [███████████████████░]  99.7% (1272/1276)
+  pl (polish)          [████████░░░░░░░░░░░░]  41.0% (523/1276)
+  ru (russian)         [███████████████░░░░░]  78.1% (996/1276)
+  sv (swedish)         [██████░░░░░░░░░░░░░░]  30.8% (393/1276)
+  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.7% (264/1276)
+  ua (ukrainian)       [████████████████████] 100.0% (1276/1276)
+  zho (tchinese)       [████████████████░░░░]  83.8% (1069/1276)
 ```
 
 ## Menu Translation Status
@@ -81,9 +81,9 @@ Automated translation linter reports for cs2kz-metamod.
 
 ## Last Updated
 
-- **Commit:** [`f94a4d4`](https://github.com/laazzee/cs2kz-metamod/commit/f94a4d4341cf2d508220b770e4e8b0f5e3bbef8c)
-- **Time:** 2026-11-11 21:13:48 UTC
-- **Message:** Limit turn binds instead of banning them
+- **Commit:** [`22f3bae5`](https://github.com/laazzee/cs2kz-metamod/commit/22f3bae5e0d84ad6a7368519bdbcf3ea46eaf694)
+- **Time:** 2027-01-01 18:17:31 UTC
+- **Message:** Ukrainian translations (#702)
 
 ---
 
